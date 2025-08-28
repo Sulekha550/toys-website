@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | TinyToys</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #fff4f7, #ffe4ec);
+      color: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    .page-wrapper {
+      width: 100%;
+      max-width: 1200px;
+      background-color: white;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      margin: 40px;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    header {
+      background: #ffb6b9;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 32px;
+    }
+
+    .about-section {
+      padding: 60px 30px;
+      text-align: center;
+    }
+
+    .about-section h2 {
+      font-size: 42px;
+      margin-bottom: 30px;
+      color: #e91e63;
+    }
+
+    .about-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      margin: 0 auto;
+    }
+
+    .about-grid img {
+      width: 280px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .about-text {
+      max-width: 600px;
+      background: lavenderblush;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+      font-size: 18px;
+      line-height: 1.8;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .quote {
+      margin-top: 20px;
+      font-style: italic;
+      font-size: 16px;
+      color: #888;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-10px);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .about-grid {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .page-wrapper {
+        margin: 20px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <header>
+      <h1>About Us</h1>
+    </header>
+
+    <section class="about-section" id="about">
+      
+      <div class="about-grid">
+        <img src="img.jpeg" alt="Toy Image Left" />
+        <div class="about-text">
+          <p>
+            Welcome to <strong>TinyToys</strong>! We’re on a joyful mission to fill children’s lives with playful memories through toys that delight and educate.
+            <br><br>
+            Our collection is handpicked with love — from adorable teddy bears to exciting puzzles and DIY learning kits. At TinyToys, imagination has no limits.
+          </p>
+          <div class="quote">
+            “A toy is never just a toy — it's a little piece of magic.”
+          </div>
+        </div>
+        <img src="gudda.jpeg" alt="Toy Image Right" />
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

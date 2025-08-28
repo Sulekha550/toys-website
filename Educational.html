@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Educational Toys | TinyToys</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff9f5;
+      color: #333;
+    }
+
+    header {
+      background: #ffb6b9;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: white;
+      font-size: 36px;
+    }
+
+    .hero {
+      background: url('https://cdn.pixabay.com/photo/2017/06/21/07/49/teddy-bear-2428325_1280.jpg') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 5px #444;
+      font-size: 40px;
+      font-weight: bold;
+    }
+
+    .section-title {
+      text-align: center;
+      margin: 40px 0 20px;
+      font-size: 32px;
+      color: #e91e63;
+    }
+
+    .toy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 25px;
+      padding: 0 40px 60px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    .price {
+      color: #d81b60;
+      font-weight: bold;
+      margin: 5px 0;
+    }
+
+    .btn {
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #ffb6b9;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #f48fb1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #ffe0e6;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1> Educational Toys Collection</h1>
+  </header>
+
+  <h2 class="section-title">Learn Through Play</h2>
+
+  <div class="toy-grid">
+    <div class="card">
+      <img src="E1.webp" alt="Alphabet Blocks">
+      <h3>Alphabet Blocks</h3>
+      <p class="price">₹499</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="E2.webp" alt="Math Puzzle">
+      <h3>Math Puzzle</h3>
+      <p class="price">₹399</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="E3.webp" alt="Animal Learning Chart">
+      <h3>Animal Learning Chart</h3>
+      <p class="price">₹599</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="E4.png" alt="Shape Sorter">
+      <h3>Shape Sorter</h3>
+      <p class="price">₹459</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="E5.webp" alt="Color & Count Cubes">
+      <h3>Color & Count Cubes</h3>
+      <p class="price">₹349</p>
+      <button class="btn">Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="E6.jpeg" alt="Story Book Plush">
+      <h3>Story Book Plush</h3>
+      <p class="price">₹649</p>
+      <button class="btn">Buy Now</button>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 TinyToys | All rights reserved
+  </footer>
+
+</body>
+</html>
